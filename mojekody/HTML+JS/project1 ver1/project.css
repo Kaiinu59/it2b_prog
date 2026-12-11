@@ -1,0 +1,76 @@
+body {
+        background-color: azure;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: darkslategray;
+        margin: 20px;
+}
+header {
+        background-color: blanchedalmond;
+        border: 2px solid cadetblue;
+        border-radius: 8px;
+        padding: 12px;
+        margin-bottom: 20px;
+}
+     
+nav a {
+        color: cadetblue;
+        text-decoration: none;
+        font-weight: bold;
+        margin-right: 15px;
+}
+     
+nav a:hover {
+        text-decoration: underline;
+}
+     
+h1, h2 {
+        color: cadetblue;
+        border-bottom: 2px solid cadetblue;
+        padding-bottom: 5px;
+}
+     
+h3 {
+        color: cadetblue;
+        margin-top: 15px;
+}
+     
+.card {
+        background-color: white;
+        border: 2px solid cadetblue;
+        border-radius: 8px;
+        padding: 15px;
+        margin-bottom: 15px;
+}
+     
+.card a {
+        color: cadetblue;
+        font-weight: bold;
+}
+     
+table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+}
+     
+th, td {
+        border: 1px solid cadetblue;
+        padding: 8px;
+        text-align: left;
+}
+     
+th {
+        background-color: blanchedalmond;
+        color: cadetblue;
+}
+     
+.city-photo {
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        border: 2px solid cadetblue;
+        border-radius: 8px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        display: block;
+}   
