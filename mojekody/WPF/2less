@@ -1,0 +1,78 @@
+ private void Button_Click(object sender, RoutedEventArgs e)
+ {
+     string selectedNumber = null;
+
+          if (Rb1.IsChecked == true) selectedNumber = "1";
+     else if (Rb2.IsChecked == true) selectedNumber = "2";
+     else if (Rb3.IsChecked == true) selectedNumber = "3";
+     else if (Rb4.IsChecked == true) selectedNumber = "4";
+     else if (Rb5.IsChecked == true) selectedNumber = "5";
+     else if (Rb6.IsChecked == true) selectedNumber = "6";
+     else if (Rb7.IsChecked == true) selectedNumber = "7";
+     else if (Rb8.IsChecked == true) selectedNumber = "8";
+     else if (Rb9.IsChecked == true) selectedNumber = "9";
+     else if (Rb10.IsChecked == true) selectedNumber = "10";
+
+     if (selectedNumber != null)
+     {
+         Vypis.Text = selectedNumber;
+     }
+     else
+     {
+         Vypis.Text = "Blublu";
+     }
+ }
+
+
+
+
+ private void Button_Click(object sender, RoutedEventArgs e)
+ {
+     string selectedNumber = null;
+     IfVisibleImg.Visibility = Visibility.Hidden;
+
+     if (Rb1.IsChecked == true) selectedNumber = "1";
+     else if (Rb2.IsChecked == true) selectedNumber = "2";
+     else if (Rb3.IsChecked == true) selectedNumber = "3";
+     else if (Rb4.IsChecked == true) selectedNumber = "4";
+     else if (Rb5.IsChecked == true) selectedNumber = "5";
+     else if (Rb6.IsChecked == true) selectedNumber = "6";
+     else if (Rb7.IsChecked == true) selectedNumber = "7";
+     else if (Rb8.IsChecked == true) selectedNumber = "8";
+     else if (Rb9.IsChecked == true) selectedNumber = "9";
+     else if (Rb10.IsChecked == true) selectedNumber = "10";
+
+     if (selectedNumber != null)
+     {
+         Vypis.Text = selectedNumber;
+     }
+     else
+     {
+         Vypis.Text = "Blublu";
+     }
+
+     if (selectedNumber != null && ParseConsole selectedNumber >= 1)
+     {
+         IfVisibleImg.Visibility = Visibility.Visible;
+     }
+ }
+
+ private void RadioButton_Checked(object sender, RoutedEventArgs e)
+ {
+     
+ }
+
+
+
+
+
+
+         <RadioButton x:Name="Rb2" Content="2" HorizontalAlignment="Center" Margin="0,44,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="48"/>
+        <RadioButton x:Name="Rb3" Content="3" HorizontalAlignment="Center" Margin="0,66,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="48"/>
+        <RadioButton x:Name="Rb4" Content="4" HorizontalAlignment="Center" Margin="0,88,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="48"/>
+        <RadioButton x:Name="Rb5" Content="5" HorizontalAlignment="Center" Margin="0,110,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="48"/>
+        <RadioButton x:Name="Rb6" Content="6" HorizontalAlignment="Center" Margin="0,132,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="48"/>
+        <RadioButton x:Name="Rb7" Content="7" HorizontalAlignment="Center" Margin="0,154,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="48"/>
+        <RadioButton x:Name="Rb8" Content="8" HorizontalAlignment="Center" Margin="0,176,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="48"/>
+        <RadioButton x:Name="Rb9" Content="9" HorizontalAlignment="Center" Margin="0,198,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="48"/>
+        <RadioButton x:Name="Rb10" Content="10&#xD;&#xA;10&#xD;&#xA;10" HorizontalAlignment="Center" Margin="0,220,0,0" VerticalAlignment="Top" FontSize="20" Height="22" Checked="RadioButton_Checked" GroupName="RadButtRange" Width="49"/>
